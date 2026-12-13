@@ -59,6 +59,7 @@
       gui.enable = true;
     };
     nh.enable = true;
+    qbz.enable = true;
     udiskie.enable = true;
     wezterm.enable = true;
     zathura.enable = true;

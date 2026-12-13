@@ -44,7 +44,6 @@
     link = {
       dir = [
       ".config/guitarix"
-      ".config/qbz"
       ".config/feedback-desktop"
       ".config/rufin"
       ".local/share/rufin"
