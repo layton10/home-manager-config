@@ -12,11 +12,11 @@
         feedback-desktop =
           let
             pname = "feedback-desktop";
-            version = "0.3.0-alpha.1";
+            version = "0.4.20";
 
             src = final.fetchurl {
-              url = "https://github.com/got-feedBack/feedBack-desktop/releases/download/v${version}/feedback-0.3.0-x86_64.AppImage";
-              sha256 = "beaf08a9513ab97afb4943277406f1584b86c6ad4f5a702c1646712a600d5f83";
+              url = "https://github.com/mattromano/feedBack-desktop/releases/download/v${version}/feedback-0.3.0-x86_64.AppImage";
+              sha256 = "ba30160615a1864ce8493ce7ea16cd12684e41d3b2bbd5dd62b15790ec7b6c87";
             };
 
             appimageContents = final.appimageTools.extractType2 {
@@ -49,7 +49,7 @@
 
             meta = with final.lib; {
               description = "Native wrapper for feedBack CDLC browser";
-              homepage = "https://github.com/got-feedBack/feedBack-desktop";
+              homepage = "https://github.com/mattromano/feedBack-desktop";
               license = licenses.mit;
               platforms = [ "x86_64-linux" ];
               mainProgram = pname;

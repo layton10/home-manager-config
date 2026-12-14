@@ -74,7 +74,7 @@
     pkgs.digital
     pkgs.discord
     pkgs-stable.supercell-wx
-    pkgs.sweethome3d.application
+    pkgs.sweethome3d
     pkgs.qelectrotech
 
     pkgs.rnote
