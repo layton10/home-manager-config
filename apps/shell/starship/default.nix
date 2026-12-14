@@ -36,7 +36,6 @@
         impure_msg = "[impure](bold dimmed red)";
         pure_msg = "[pure](bold dimmed green)";
         style = "bold italic dimmed blue";
-        unknown_msg = "[]";
         heuristic = true;
       };
 
