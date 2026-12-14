@@ -75,7 +75,7 @@
     pkgs.discord
     pkgs-stable.supercell-wx
     pkgs.sweethome3d
-    pkgs.qelectrotech
+    pkgs.voicebox
 
     pkgs.rnote
     pkgs.wofi

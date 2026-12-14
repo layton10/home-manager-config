@@ -30,6 +30,7 @@
     RadarOmega.url = ./pkgs/RadarOmega;
     LTspice.url = ./pkgs/LTspice;
     feedBack.url = ./pkgs/feedBack;
+    voicebox.url = ./pkgs/voicebox;
   };
 
   outputs =
@@ -44,6 +45,7 @@
       LTspice,
       RadarOmega,
       feedBack,
+      voicebox,
       ...
     }@inputs:
     let
@@ -55,6 +57,7 @@
         nix-matlab.overlay
         LTspice.overlays.default
         feedBack.overlays.default
+        voicebox.overlays.default
 
         (import ./overlays/spyder.nix)
         (import ./overlays/foliate.nix)
