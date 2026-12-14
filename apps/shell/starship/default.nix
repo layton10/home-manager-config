@@ -36,7 +36,8 @@
         impure_msg = "[impure](bold dimmed red)";
         pure_msg = "[pure](bold dimmed green)";
         style = "bold italic dimmed blue";
-        heuristic = true;
+        unknown_msg = "[]";
+        heuristic = false;
       };
 
       directory = {
