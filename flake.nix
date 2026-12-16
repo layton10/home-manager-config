@@ -113,6 +113,8 @@
         };
       };
 
+      packages.${system}.sweethome3d = pkgs-unstable.callPackage ./pkgs/sweethome3d { };
+
       formatter.x86_64-linux = nixpkgs.legacyPackages.x86_64-linux.nixfmt-tree;
 
       apps.${system}.default =
