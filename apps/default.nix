@@ -4,6 +4,7 @@
     ./btop
     ./git
     ./mango
+    ./pinnacle
     ./mpv
     ./neovim
     ./nh

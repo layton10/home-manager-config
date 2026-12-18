@@ -53,6 +53,7 @@
     btop.enable = true;
     git.enable = true;
     mango.enable = true;
+    pinnacle.enable = true;
     mpv.enable = true;
     neovim = {
       enable = true;

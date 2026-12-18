@@ -5,7 +5,7 @@ local tiling_opacity = 0.78
 local stacking_opacity = 1
 
 local session = io.popen("echo $XDG_CURRENT_DESKTOP"):read("*l")
-if session == "mango" or session == "Hyprland" then
+if session == "mango" or session:lower() == "pinnacle" or session == "Hyprland" then
     config.window_background_opacity = tiling_opacity
 else
     config.window_background_opacity = stacking_opacity
